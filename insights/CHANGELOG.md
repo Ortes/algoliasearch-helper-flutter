@@ -1,3 +1,7 @@
+## 1.0.5
+
+ - **FIX**(UserTokenStorage): Migrate from hive to hive_ce fix wasm runtime error (#21).
+
 ## 1.0.4
 
  - **FIX**(insights): skip pushing events if empty (#170).
